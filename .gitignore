@@ -1,0 +1,9 @@
+# Editor settings
+.vscode/
+
+# System files
+.DS_Store
+
+# Future use (when you reach JavaScript)
+node_modules/
+.env 
